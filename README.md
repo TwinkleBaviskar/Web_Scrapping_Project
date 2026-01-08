@@ -33,8 +33,8 @@ This project implements a complete web scraping solution that:
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/yourusername/quotes-scraping-project.git
-cd quotes-scraping-project
+git clone https://github.com/TwinkleBaviskar/Web_Scrapping_Project.git
+cd django_project
 ```
 ### Step 2: Install Dependencies
 ```bash
@@ -74,7 +74,7 @@ python manage.py createsuperuser
 
 📁 **Project Structure**
 ```bash
-    quotes-scraping-project/
+    Web_Scrapping_Project/
     ├── scraper.py              # Main scraping script
     ├── quotes.csv              # Generated CSV file with scraped data
     ├── quotes.db               # SQLite database file
@@ -129,12 +129,12 @@ CREATE TABLE quotes (
 - ✅ **CSV and database export**
 
 ### 🌐 Django Application Features
-- ✅ MVC architecture
-- ✅ Template inheritance
-- ✅ Static file serving
-- ✅ Admin interface
-- ✅ Responsive design
-- ✅ Data validation
+- ✅ **MVC architecture**
+- ✅ **Template inheritance**
+- ✅ **Static file serving**
+- ✅ **Admin interface**
+- ✅ **Responsive design**
+- ✅ **Data validation**
 
 ## 🔧 Customization
 
@@ -182,41 +182,46 @@ After running the scraper, you should have:
 ```bash
 pip install django==4.2.7
 ```
-bash
-pip install django==4.2.7
-Database connection errors
 
-bash
+**Database connection errors**
+```bash
 # Delete old database and re-run scraper
 rm quotes.db
 python scraper.py
 cd django_project
 python manage.py migrate
-Port 8000 already in use
+```
+**Port 8000 already in use**
 
-bash
+```bash
 python manage.py runserver 8080  # Use port 8080 instead
-CSV file not found
+```
+**CSV file not found**
 
-bash
+```bash
 # Make sure you're in the correct directory
 cd /path/to/project
 python scraper.py
-Debugging Scripts
-Check database contents:
+```
+**Debugging Scripts**
+**Check database contents:**
 
-bash
+```bash
 python -c "import sqlite3; conn = sqlite3.connect('quotes.db'); cursor = conn.cursor(); cursor.execute('SELECT COUNT(*) FROM quotes'); print(f'Quotes in DB: {cursor.fetchone()[0]}')"
-Check CSV file:
+```
+**Check CSV file:**
 
-bash
+```bash
 python -c "import pandas as pd; df = pd.read_csv('quotes.csv'); print(f'Rows in CSV: {len(df)}'); print(df.head())"
-🧪 Running Tests
+```
+
+## 🧪 Running Tests
 To run the test suite:
 
-bash
+```bash
 cd django_project
 python manage.py test
+```
 
 ## 🤝 Contributing
 
@@ -228,10 +233,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 - Push to the branch (`git push origin feature/AmazingFeature`)
 - Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License – see the LICENSE file for details.
-
 ---
 ## 🙏 Acknowledgments
 
@@ -241,18 +242,13 @@ This project is licensed under the MIT License – see the LICENSE file for deta
 
 ---
 
-## 📞 Support
-
-If you encounter any problems or have questions:
-
-- Check the Troubleshooting section
-- Open an Issue
-- Email: your.email@example.com
-
----
-
-## 🌟 Show Your Support
-
 Give a ⭐️ if this project helped you!
+
+**Developed By,**
+
+
+**Twinkle Baviskar**
+
+
 
 
